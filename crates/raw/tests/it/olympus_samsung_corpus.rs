@@ -8,7 +8,7 @@
 //! pinned only (its small JPEG gives r 0.59); its render was inspected by eye.
 //! Missing files are reported as skipped.
 
-use lightcraft_raw::{RawData, decode, probe_info};
+use lightcraft_raw::{RawData, decode, embedded_preview, probe_info};
 use std::path::{Path, PathBuf};
 
 fn corpus() -> PathBuf {
